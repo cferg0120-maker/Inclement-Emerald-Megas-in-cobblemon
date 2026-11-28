@@ -1,0 +1,17 @@
+{
+  "species": "cobblemon:butterfree",
+  "order": 1,
+  "variations": [
+    {
+      "aspects": ["mega"],
+      "poser": "cobblemon:butterfree_gigantamax",
+      "model": "cobblemon:butterfree_gmax.geo",
+      "texture": "cobblemon:textures/pokemon/0012_butterfree/butterfree_gmax.png",
+      "layers": []
+    },
+    {
+      "aspects": ["mega","shiny" ],
+      "texture": "cobblemon:textures/pokemon/0012_butterfree/butterfree_gmax_shiny.png"
+    }
+  ]
+}

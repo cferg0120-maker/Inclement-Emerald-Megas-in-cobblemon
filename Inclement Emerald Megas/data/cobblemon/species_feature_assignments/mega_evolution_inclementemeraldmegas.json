@@ -1,0 +1,11 @@
+{
+    "pokemon": [
+    "kingdra",
+	"butterfree",
+	"machamp",
+	"kingler",
+	"milotic",
+	"lapras"
+],
+    "features": ["mega_evolution"]
+}

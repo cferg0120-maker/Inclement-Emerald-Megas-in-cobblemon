@@ -1,0 +1,28 @@
+{
+    "target": "cobblemon:kingdra",
+    "features": ["mega_evolution"],
+    "forms": [
+        {
+            "name": "Mega",
+            "pokedex": ["cobblemon.species.kingdra-mega.desc"],
+            "primaryType": "water",
+            "secondaryType": "dragon",
+            "abilities": ["swiftswim", "swiftswim", "h:swiftswim"],
+            "labels": ["gen2", "mega"],
+            "aspects": ["mega"],
+            "baseStats": {
+                "hp": 75,
+                "attack": 105,
+                "defence": 100,
+                "special_attack": 145,
+                "special_defence": 100,
+                "speed": 115
+            },
+            "battleOnly": true,
+            "dynamaxBlocked": true,
+            "baseScale": 0.9,
+            "height": 18,
+            "weight": 1720
+        }
+    ]
+}

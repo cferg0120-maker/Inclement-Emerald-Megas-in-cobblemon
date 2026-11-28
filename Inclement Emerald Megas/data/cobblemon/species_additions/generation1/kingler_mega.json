@@ -1,0 +1,27 @@
+{
+    "target": "cobblemon:kingler",
+    "features": ["mega_evolution"],
+    "forms": [
+        {
+            "name": "Mega",
+            "pokedex": ["cobblemon.species.kingler-mega.desc"],
+            "primaryType": "water",
+            "abilities": ["toughclaws", "toughclaws", "h:toughclaws"],
+            "labels": ["gen1", "mega"],
+            "aspects": ["mega"],
+            "baseStats": {
+                "hp": 80,
+                "attack": 170,
+                "defence": 135,
+                "special_attack": 50,
+                "special_defence": 80,
+                "speed": 85
+            },
+            "battleOnly": true,
+            "dynamaxBlocked": true,
+            "baseScale": 0.85,
+            "height": 19,
+            "weight": 800
+        }
+    ]
+}

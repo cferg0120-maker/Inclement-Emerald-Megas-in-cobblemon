@@ -1,0 +1,28 @@
+{
+    "target": "cobblemon:butterfree",
+    "features": ["mega_evolution"],
+    "forms": [
+        {
+            "name": "Mega",
+            "pokedex": ["cobblemon.species.butterfree-mega.desc"],
+            "primaryType": "bug",
+            "secondaryType": "flying",
+            "abilities": ["compoundeyes", "compoundeyes", "h:compoundeyes"],
+            "labels": ["gen1", "mega"],
+            "aspects": ["mega"],
+            "baseStats": {
+                "hp": 60,
+                "attack": 15,
+                "defence": 60,
+                "special_attack": 160,
+                "special_defence": 120,
+                "speed": 110
+            },
+            "battleOnly": true,
+            "dynamaxBlocked": true,
+            "baseScale": 0.6,
+            "height": 11,
+            "weight": 420
+        }
+    ]
+}

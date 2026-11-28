@@ -1,0 +1,9 @@
+{
+  "entryId": "cobblemon:machamp",
+  "forms": [
+    {
+      "displayForm": "Mega",
+      "unlockForms": ["Mega"]
+    }
+  ]
+}

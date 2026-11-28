@@ -1,0 +1,32 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [" b ", "lel", " # "],
+  "key": {
+    "#": {
+      "item": "minecraft:lapis_lazuli"
+    },
+    "b": {
+      "item": "cobblemon:dragon_scale"
+    },
+    "l": {
+      "item": "cobblemon:mystic_water"
+    },
+    "e": {
+      "item": "mega_showdown:mega_stone"
+    }
+  },
+  "result": {
+    "count": 1,
+    "id": "minecraft:echo_shard",
+    "components": {
+      "minecraft:custom_model_data": 1201,
+      "minecraft:item_name": "{\"translate\":\"item.name.kingdranite\", \"italic\":false}",
+      "minecraft:lore": [
+        "{\"translate\":\"item.desc.kingdranite\", \"color\":\"gray\", \"italic\":false}"
+      ],
+      "mega_showdown:registry_type_component": "mega",
+      "mega_showdown:registry_location_component": "inclementemeraldmegas:kingdranite"
+    }
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [" b ", "lel", " # "],
+  "key": {
+    "#": {
+      "item": "minecraft:emerald"
+    },
+    "b": {
+      "item": "cobblemon:fairy_feather"
+    },
+    "l": {
+      "item": "cobblemon:prism_scale"
+    },
+    "e": {
+      "item": "mega_showdown:mega_stone"
+    }
+  },
+  "result": {
+    "count": 1,
+    "id": "minecraft:echo_shard",
+    "components": {
+      "minecraft:custom_model_data": 1205,
+      "minecraft:item_name": "{\"translate\":\"item.name.miloticite\", \"italic\":false}",
+      "minecraft:lore": [
+        "{\"translate\":\"item.desc.miloticite\", \"color\":\"gray\", \"italic\":false}"
+      ],
+      "mega_showdown:registry_type_component": "mega",
+      "mega_showdown:registry_location_component": "inclementemeraldmegas:miloticite"
+    }
+  }
+}
