@@ -1,7 +1,0 @@
-{
- "pack":{
-  "pack_format": 48,
-  "supported_formats": { "min_inclusive": 34, "max_inclusive": 48 },
-  "description": "This is a fan-project that aims to recreat the Megas from Inclement Emerald and is in no way affiliated with the creators of Inclement Emerald."
- }
-}
